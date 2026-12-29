@@ -12,7 +12,8 @@ ExecStart=/opt/bin/cfssl serve \
     -port=8888 \
     -config=/etc/cfssl/config.json \
     -ca=ca.pem \
-    -ca-key=ca-key.pem
+    -ca-key=ca-key.pem \
+    -disable=newcert,newkey,init_ca,gencrl,bundle,scan,scaninfo,certinfo,certadd
 Restart=on-failure
 RestartSec=10
 [Install]
